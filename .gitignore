@@ -1,0 +1,13 @@
+# Skip simulation output and job logs: too large
+runs/
+zero_force/
+logs/
+*.xtc
+*.h5
+
+# Python and Jupyter by-products
+__pycache__/
+*.egg-info/
+.ipynb_checkpoints/
+.DS_Store
+.vscode/

@@ -1,0 +1,17 @@
+name: fold_star_env
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11.6
+  - openmm=8.0.0
+  - pdbfixer=1.9
+  - mdtraj=1.9.9
+  - numpy=1.26.0
+  - scipy=1.11.3
+  - pandas=2.1.2
+  - matplotlib-base=3.8.0
+  - pytables=3.9.1       
+  - jupyterlab=4.0.7
+  - ipykernel=6.26.0
+  - ipython=9.15.0
+  - pip

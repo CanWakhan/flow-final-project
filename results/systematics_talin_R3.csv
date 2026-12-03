@@ -1,0 +1,6 @@
+system,check,slope_pN_per_decade,x_dagger_nm,x_dagger_low,x_dagger_high
+talin_R3,"main (12 pN, 51-frame window, recorded F)",29.883503362434347,0.35142064411367996,0.2801204313946786,0.3995202809432348
+talin_R3,threshold 10 pN,27.041652790629975,0.3883520020506611,,
+talin_R3,threshold 15 pN,31.46479524485526,0.3337596802482643,,
+talin_R3,equal-travel window,19.5743143465871,0.536503083278165,,
+talin_R3,"force along chain, F cos θ",29.230105243865328,0.3592761610806735,,

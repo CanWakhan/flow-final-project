@@ -1,0 +1,6 @@
+system,check,slope_pN_per_decade,x_dagger_nm,x_dagger_low,x_dagger_high
+ribonuclease_h,"main (12 pN, 51-frame window, recorded F)",67.85329494700896,0.15477037641578706,0.13100197083693466,0.18740788870854427
+ribonuclease_h,threshold 10 pN,76.9586701027693,0.1364586990130707,,
+ribonuclease_h,threshold 15 pN,74.23958362178514,0.14145661233097684,,
+ribonuclease_h,equal-travel window,69.9661266871959,0.15009663243115975,,
+ribonuclease_h,"force along chain, F cos θ",67.7114975717634,0.15509448729693048,,
