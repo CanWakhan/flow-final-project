@@ -10,7 +10,8 @@
 
 # Production pulls (report §2.3–2.4), one array task per seed. Arguments:
 # system, dx_max (nm), speed (nm/ns), frames written during the pull.
-# Paths starting /path/to/ stand for the cluster's own.
+# Paths starting /path/to/ are a placeholder for the cluster's own
+# for security reasons.
 
 set -euo pipefail
 mkdir -p logs

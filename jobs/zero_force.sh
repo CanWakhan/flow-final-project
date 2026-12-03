@@ -11,7 +11,8 @@
 # Zero-force controls (report §2.4): the springs stay off (k = 0) for EQUILNS
 # ns, one array task per seed. The 0.1 ns tail with fixed anchors (--dx-max 0)
 # only sets one frame per 100 ps and is not analysed.
-# Paths starting /path/to/ stand for the cluster's own.
+# Paths starting /path/to/ are a placeholder for the cluster's own
+# for security reasons.
 
 set -euo pipefail
 mkdir -p logs
