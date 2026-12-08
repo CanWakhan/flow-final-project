@@ -9568,12 +9568,12 @@ slope 20.9 pN/decade, x‡ 0.50 nm: inside the main interval
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [24]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># Figure 3 panel: first steps at 12 pN as the fraction of each speed's runs in</span>
 <span class="c1"># 1 nm bins (speeds with fewer than 5 runs are not drawn). The axis stops 2 nm</span>
-<span class="c1"># past the 90th percentile; runs beyond it are listed on the panel.</span>
+<span class="c1"># past the 90th percentile; runs beyond it are printed below, for Table A4's caption.</span>
 <span class="n">BIN_NM</span> <span class="o">=</span> <span class="mf">1.0</span>
 <span class="n">FIG3_FONTS</span> <span class="o">=</span> <span class="p">{</span><span class="s2">"font.size"</span><span class="p">:</span> <span class="mi">8</span><span class="p">,</span> <span class="s2">"axes.labelsize"</span><span class="p">:</span> <span class="mi">9</span><span class="p">,</span> <span class="s2">"legend.fontsize"</span><span class="p">:</span> <span class="mi">8</span><span class="p">,</span>
               <span class="s2">"xtick.labelsize"</span><span class="p">:</span> <span class="mi">8</span><span class="p">,</span> <span class="s2">"ytick.labelsize"</span><span class="p">:</span> <span class="mi">8</span><span class="p">}</span>
@@ -9599,10 +9599,6 @@ slope 20.9 pN/decade, x‡ 0.50 nm: inside the main interval
     <span class="n">ax</span><span class="o">.</span><span class="n">set_ylim</span><span class="p">(</span><span class="mi">0</span><span class="p">,</span> <span class="mf">1.55</span> <span class="o">*</span> <span class="n">ax</span><span class="o">.</span><span class="n">get_ylim</span><span class="p">()[</span><span class="mi">1</span><span class="p">])</span>           <span class="c1"># room for the legend</span>
     <span class="n">ax</span><span class="o">.</span><span class="n">set_xticks</span><span class="p">(</span><span class="n">bins</span><span class="p">[</span><span class="n">bins</span> <span class="o">&lt;=</span> <span class="n">x_max</span><span class="p">])</span>
     <span class="n">beyond</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">sort</span><span class="p">(</span><span class="n">all_steps</span><span class="p">[</span><span class="n">all_steps</span> <span class="o">&gt;</span> <span class="n">x_max</span><span class="p">])</span>
-    <span class="k">if</span> <span class="nb">len</span><span class="p">(</span><span class="n">beyond</span><span class="p">):</span>
-        <span class="n">ax</span><span class="o">.</span><span class="n">text</span><span class="p">(</span><span class="mf">0.98</span><span class="p">,</span> <span class="mf">0.52</span><span class="p">,</span> <span class="sa">f</span><span class="s2">"not shown: </span><span class="si">{</span><span class="nb">len</span><span class="p">(</span><span class="n">beyond</span><span class="p">)</span><span class="si">}</span><span class="s2"> run</span><span class="si">{</span><span class="s1">'s'</span><span class="w"> </span><span class="k">if</span><span class="w"> </span><span class="nb">len</span><span class="p">(</span><span class="n">beyond</span><span class="p">)</span><span class="w"> </span><span class="o">&gt;</span><span class="w"> </span><span class="mi">1</span><span class="w"> </span><span class="k">else</span><span class="w"> </span><span class="s1">''</span><span class="si">}</span><span class="s2"> at "</span>
-                <span class="o">+</span> <span class="s2">", "</span><span class="o">.</span><span class="n">join</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">step</span><span class="si">:</span><span class="s2">.1f</span><span class="si">}</span><span class="s2">"</span> <span class="k">for</span> <span class="n">step</span> <span class="ow">in</span> <span class="n">beyond</span><span class="p">)</span> <span class="o">+</span> <span class="s2">" nm"</span><span class="p">,</span>
-                <span class="n">transform</span><span class="o">=</span><span class="n">ax</span><span class="o">.</span><span class="n">transAxes</span><span class="p">,</span> <span class="n">ha</span><span class="o">=</span><span class="s2">"right"</span><span class="p">,</span> <span class="n">va</span><span class="o">=</span><span class="s2">"top"</span><span class="p">)</span>
     <span class="n">ax</span><span class="o">.</span><span class="n">set_xlabel</span><span class="p">(</span><span class="s2">"extension gained between ruptures 1 and 2 (nm)"</span><span class="p">)</span>
     <span class="n">ax</span><span class="o">.</span><span class="n">set_ylabel</span><span class="p">(</span><span class="sa">f</span><span class="s2">"</span><span class="si">{</span><span class="n">LABEL</span><span class="si">}</span><span class="se">\n</span><span class="s2">fraction of runs"</span><span class="p">)</span>
     <span class="n">ax</span><span class="o">.</span><span class="n">legend</span><span class="p">(</span><span class="n">frameon</span><span class="o">=</span><span class="kc">False</span><span class="p">,</span> <span class="n">loc</span><span class="o">=</span><span class="s2">"upper right"</span><span class="p">)</span>
@@ -10046,7 +10042,7 @@ slope 20.9 pN/decade, x‡ 0.50 nm: inside the main interval
 <div class="jp-Collapser jp-InputCollapser jp-Cell-inputCollapser">
 </div>
 <div class="jp-InputArea jp-Cell-inputArea">
-<div class="jp-InputPrompt jp-InputArea-prompt">In [29]:</div>
+<div class="jp-InputPrompt jp-InputArea-prompt">In [ ]:</div>
 <div class="jp-CodeMirrorEditor jp-Editor jp-InputArea-editor" data-type="inline">
 <div class="cm-editor cm-s-jupyter">
 <div class="highlight hl-ipython3"><pre><span></span><span class="c1"># The example seed: the lowest seed with a run at every speed. Heavy-atom</span>
@@ -10055,7 +10051,7 @@ slope 20.9 pN/decade, x‡ 0.50 nm: inside the main interval
 <span class="c1"># 1 / (1 + exp(BETA (r - LAMBDA r0))). Red: screened ruptures before the</span>
 <span class="c1"># crossing; grey dashed: those after it. A drop is structural if the</span>
 <span class="c1"># heavy-atom Q steps down within about 1 nm of it.</span>
-<span class="n">BETA</span><span class="p">,</span> <span class="n">LAMBDA</span><span class="p">,</span> <span class="n">NATIVE_CUTOFF</span> <span class="o">=</span> <span class="mf">50.0</span><span class="p">,</span> <span class="mf">1.8</span><span class="p">,</span> <span class="mf">0.45</span>      <span class="c1"># 1/nm, unitless, nm</span>
+<span class="n">BETA</span><span class="p">,</span> <span class="n">LAMBDA</span><span class="p">,</span> <span class="n">NATIVE_CUTOFF</span> <span class="o">=</span> <span class="mf">50.0</span><span class="p">,</span> <span class="mf">1.8</span><span class="p">,</span> <span class="mf">0.45</span>    
 <span class="n">EXAMPLE_SEED</span> <span class="o">=</span> <span class="nb">min</span><span class="p">(</span><span class="nb">set</span><span class="o">.</span><span class="n">intersection</span><span class="p">(</span>
     <span class="o">*</span><span class="p">(</span><span class="nb">set</span><span class="p">(</span><span class="n">tier</span><span class="p">[</span><span class="s2">"seed"</span><span class="p">])</span> <span class="k">for</span> <span class="n">_</span><span class="p">,</span> <span class="n">tier</span> <span class="ow">in</span> <span class="n">run_index</span><span class="o">.</span><span class="n">groupby</span><span class="p">(</span><span class="s2">"pull_speed_nm_per_ns"</span><span class="p">))))</span>
 
